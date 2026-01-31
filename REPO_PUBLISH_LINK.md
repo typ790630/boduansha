@@ -6,7 +6,7 @@
 
 - 远程仓库平台：GitHub / Gitee / GitLab（任选）
 - 远程仓库地址（HTTPS 或 SSH）：
-  - origin = `https://github.com/typ790630/README-License.git`
+  - origin = `https://github.com/typ790630/boduansha.git`
 
 ## 2) 推送命令（任意终端）
 
@@ -32,7 +32,7 @@ git push -u origin master
 
 ## 3) 推送完成后你会得到的链接
 
-- 仓库主页：`https://github.com/typ790630/README-License`
+- 仓库主页：`https://github.com/typ790630/boduansha`
 - 文档入口建议：
   - `开发文档与功能说明.md`
   - `ARCHITECTURE.md`
